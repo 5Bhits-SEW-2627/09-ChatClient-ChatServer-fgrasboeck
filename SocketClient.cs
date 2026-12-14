@@ -193,7 +193,7 @@ public class SocketClient
                     continue;
 
                 // Benutzername vor die Nachricht setzen.
-                string fullMessage = $"[{username}]: {message}";
+                string fullMessage = ChatMessageFormatter.Format(username, message);
 
                 // Nachricht über den TLS-Stream senden.
                 // SslStream verschlüsselt die Daten automatisch.
